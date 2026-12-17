@@ -62,6 +62,6 @@ with col_left:
 with col_right:
  st.subheader("Earthquake Epicenter Map")
  if len(filtered) > 0:
- st.map(filtered.rename(columns={"latitude": "lat", "longitude": "lon"}))
-st.subheader("Cleaned Earthquake Records")
-st.dataframe(filtered, use_container_width=True)
+  st.map(filtered.rename(columns={"latitude": "lat", "longitude": "lon"}))
+  st.subheader("Cleaned Earthquake Records")
+  st.dataframe(filtered, use_container_width=True)

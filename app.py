@@ -22,8 +22,7 @@ def get_engine():
 @st.cache_data(ttl=60)
 def load_data():
  engine = get_engine()
- with engine.connect() as conn:
- df_clean = pd.read_sql(
+ with engine.connect() as conn: df_clean = pd.read_sql(
  text("SELECT * FROM public.earthquakes_clean ORDER BY event_time DESC"),
  conn,
  )
